@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Areca Palm">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f9f1"/>
+      <stop offset="100%" stop-color="#e2efe0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  
+  <path d="M142 196 L258 196 L244 252 Q240 264 230 264 L170 264 Q160 264 156 252 Z" fill="#c2743c"/>
+  <rect x="136" y="182" width="128" height="22" rx="6" fill="#a75f30"/>
+  <path d="M142 196 L180 196 L168 264 L170 264 Q160 264 156 252 Z" fill="#ffffff" opacity="0.08"/>
+  <ellipse cx="140.1" cy="180.0" rx="11" ry="62" fill="#316b45" opacity="1.0" transform="rotate(-75.0 140.1 180.0)"/>
+  <ellipse cx="148.4" cy="161.6" rx="11" ry="62" fill="#8cc47e" opacity="1.0" transform="rotate(-56.25 148.4 161.6)"/>
+  <ellipse cx="162.3" cy="146.8" rx="11" ry="62" fill="#316b45" opacity="1.0" transform="rotate(-37.5 162.3 146.8)"/>
+  <ellipse cx="180.1" cy="137.3" rx="11" ry="62" fill="#8cc47e" opacity="1.0" transform="rotate(-18.75 180.1 137.3)"/>
+  <ellipse cx="200.0" cy="134.0" rx="11" ry="62" fill="#316b45" opacity="1.0" transform="rotate(0.0 200.0 134.0)"/>
+  <ellipse cx="219.9" cy="137.3" rx="11" ry="62" fill="#8cc47e" opacity="1.0" transform="rotate(18.75 219.9 137.3)"/>
+  <ellipse cx="237.7" cy="146.8" rx="11" ry="62" fill="#316b45" opacity="1.0" transform="rotate(37.5 237.7 146.8)"/>
+  <ellipse cx="251.6" cy="161.6" rx="11" ry="62" fill="#8cc47e" opacity="1.0" transform="rotate(56.25 251.6 161.6)"/>
+  <ellipse cx="259.9" cy="180.0" rx="11" ry="62" fill="#316b45" opacity="1.0" transform="rotate(75.0 259.9 180.0)"/>
+</svg>

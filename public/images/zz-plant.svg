@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Zz Plant">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f9f1"/>
+      <stop offset="100%" stop-color="#e2efe0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  
+  <path d="M142 196 L258 196 L244 252 Q240 264 230 264 L170 264 Q160 264 156 252 Z" fill="#c2743c"/>
+  <rect x="136" y="182" width="128" height="22" rx="6" fill="#a75f30"/>
+  <path d="M142 196 L180 196 L168 264 L170 264 Q160 264 156 252 Z" fill="#ffffff" opacity="0.08"/>
+  <ellipse cx="134.2" cy="172.1" rx="44" ry="26" fill="#22543d" opacity="1.0" transform="rotate(-70.0 134.2 172.1)"/>
+  <ellipse cx="149.1" cy="148.0" rx="44" ry="26" fill="#5b9466" opacity="1.0" transform="rotate(-46.66666666666667 149.1 148.0)"/>
+  <ellipse cx="172.3" cy="131.7" rx="44" ry="26" fill="#22543d" opacity="1.0" transform="rotate(-23.333333333333336 172.3 131.7)"/>
+  <ellipse cx="200.0" cy="126.0" rx="44" ry="26" fill="#5b9466" opacity="1.0" transform="rotate(0.0 200.0 126.0)"/>
+  <ellipse cx="227.7" cy="131.7" rx="44" ry="26" fill="#22543d" opacity="1.0" transform="rotate(23.33333333333333 227.7 131.7)"/>
+  <ellipse cx="250.9" cy="148.0" rx="44" ry="26" fill="#5b9466" opacity="1.0" transform="rotate(46.66666666666666 250.9 148.0)"/>
+  <ellipse cx="265.8" cy="172.1" rx="44" ry="26" fill="#22543d" opacity="1.0" transform="rotate(70.0 265.8 172.1)"/>
+</svg>

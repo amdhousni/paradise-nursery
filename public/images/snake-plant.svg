@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Snake Plant">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f9f1"/>
+      <stop offset="100%" stop-color="#e2efe0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  
+  <path d="M142 196 L258 196 L244 252 Q240 264 230 264 L170 264 Q160 264 156 252 Z" fill="#c2743c"/>
+  <rect x="136" y="182" width="128" height="22" rx="6" fill="#a75f30"/>
+  <path d="M142 196 L180 196 L168 264 L170 264 Q160 264 156 252 Z" fill="#ffffff" opacity="0.08"/>
+  <ellipse cx="164.0" cy="176.8" rx="13" ry="37.1" fill="#2f6b3a" opacity="1.0" transform="rotate(-62.0 164.0 176.8)"/>
+  <ellipse cx="166.3" cy="157.7" rx="13" ry="46.4" fill="#6ea86f" opacity="1.0" transform="rotate(-41.33333333333333 166.3 157.7)"/>
+  <ellipse cx="178.4" cy="138.7" rx="13" ry="55.7" fill="#2f6b3a" opacity="1.0" transform="rotate(-20.666666666666664 178.4 138.7)"/>
+  <ellipse cx="200.0" cy="124.5" rx="13" ry="65.0" fill="#6ea86f" opacity="1.0" transform="rotate(0.0 200.0 124.5)"/>
+  <ellipse cx="221.6" cy="138.7" rx="13" ry="55.7" fill="#2f6b3a" opacity="1.0" transform="rotate(20.66666666666667 221.6 138.7)"/>
+  <ellipse cx="233.7" cy="157.7" rx="13" ry="46.4" fill="#6ea86f" opacity="1.0" transform="rotate(41.33333333333334 233.7 157.7)"/>
+  <ellipse cx="236.0" cy="176.8" rx="13" ry="37.1" fill="#2f6b3a" opacity="1.0" transform="rotate(62.0 236.0 176.8)"/>
+</svg>

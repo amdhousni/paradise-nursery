@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Pothos">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f9f1"/>
+      <stop offset="100%" stop-color="#e2efe0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  
+  <path d="M142 196 L258 196 L244 252 Q240 264 230 264 L170 264 Q160 264 156 252 Z" fill="#c2743c"/>
+  <rect x="136" y="182" width="128" height="22" rx="6" fill="#a75f30"/>
+  <path d="M142 196 L180 196 L168 264 L170 264 Q160 264 156 252 Z" fill="#ffffff" opacity="0.08"/>
+  <ellipse cx="150.0" cy="150.0" rx="22" ry="17" fill="#2f7a4f" opacity="1.0" transform="rotate(-20.0 150.0 150.0)"/>
+  <ellipse cx="163.8" cy="137.2" rx="22" ry="17" fill="#a9d99b" opacity="1.0" transform="rotate(-12.5 163.8 137.2)"/>
+  <ellipse cx="177.5" cy="126.7" rx="22" ry="17" fill="#2f7a4f" opacity="1.0" transform="rotate(-5.0 177.5 126.7)"/>
+  <ellipse cx="191.2" cy="120.5" rx="22" ry="17" fill="#a9d99b" opacity="1.0" transform="rotate(2.5 191.2 120.5)"/>
+  <ellipse cx="205.0" cy="120.0" rx="22" ry="17" fill="#2f7a4f" opacity="1.0" transform="rotate(10.0 205.0 120.0)"/>
+  <ellipse cx="218.8" cy="125.5" rx="22" ry="17" fill="#a9d99b" opacity="1.0" transform="rotate(17.5 218.8 125.5)"/>
+  <ellipse cx="232.5" cy="136.7" rx="22" ry="17" fill="#2f7a4f" opacity="1.0" transform="rotate(25.0 232.5 136.7)"/>
+  <ellipse cx="246.2" cy="152.2" rx="22" ry="17" fill="#a9d99b" opacity="1.0" transform="rotate(32.5 246.2 152.2)"/>
+  <ellipse cx="260.0" cy="170.0" rx="22" ry="17" fill="#2f7a4f" opacity="1.0" transform="rotate(40.0 260.0 170.0)"/>
+  <ellipse cx="155.0" cy="170" rx="18" ry="13" fill="#a9d99b" opacity="1.0" transform="rotate(0 155.0 170)"/>
+  <ellipse cx="185.0" cy="164" rx="18" ry="13" fill="#a9d99b" opacity="1.0" transform="rotate(0 185.0 164)"/>
+  <ellipse cx="215.0" cy="158" rx="18" ry="13" fill="#a9d99b" opacity="1.0" transform="rotate(0 215.0 158)"/>
+  <ellipse cx="245.0" cy="152" rx="18" ry="13" fill="#a9d99b" opacity="1.0" transform="rotate(0 245.0 152)"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Mint">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f9f1"/>
+      <stop offset="100%" stop-color="#e2efe0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  
+  <path d="M142 196 L258 196 L244 252 Q240 264 230 264 L170 264 Q160 264 156 252 Z" fill="#c2743c"/>
+  <rect x="136" y="182" width="128" height="22" rx="6" fill="#a75f30"/>
+  <path d="M142 196 L180 196 L168 264 L170 264 Q160 264 156 252 Z" fill="#ffffff" opacity="0.08"/>
+  <circle cx="148.0" cy="166.0" r="24" fill="#2f7a4f"/>
+  <circle cx="145.6" cy="137.4" r="24" fill="#a9d99b"/>
+  <circle cx="156.6" cy="105.9" r="24" fill="#2f7a4f"/>
+  <circle cx="191.1" cy="136.7" r="24" fill="#a9d99b"/>
+  <circle cx="211.9" cy="116.9" r="24" fill="#2f7a4f"/>
+  <circle cx="243.4" cy="105.9" r="24" fill="#a9d99b"/>
+  <circle cx="240.8" cy="152.0" r="24" fill="#2f7a4f"/>
+  <circle cx="269.3" cy="156.0" r="24" fill="#a9d99b"/>
+</svg>

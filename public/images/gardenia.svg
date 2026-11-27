@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Gardenia">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f9f1"/>
+      <stop offset="100%" stop-color="#e2efe0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  
+  <path d="M142 196 L258 196 L244 252 Q240 264 230 264 L170 264 Q160 264 156 252 Z" fill="#c2743c"/>
+  <rect x="136" y="182" width="128" height="22" rx="6" fill="#a75f30"/>
+  <path d="M142 196 L180 196 L168 264 L170 264 Q160 264 156 252 Z" fill="#ffffff" opacity="0.08"/>
+  <ellipse cx="134.2" cy="172.1" rx="44" ry="26" fill="#22543d" opacity="1.0" transform="rotate(-70.0 134.2 172.1)"/>
+  <ellipse cx="153.2" cy="144.0" rx="44" ry="26" fill="#5b9466" opacity="1.0" transform="rotate(-42.0 153.2 144.0)"/>
+  <ellipse cx="183.1" cy="128.1" rx="44" ry="26" fill="#22543d" opacity="1.0" transform="rotate(-14.0 183.1 128.1)"/>
+  <ellipse cx="216.9" cy="128.1" rx="44" ry="26" fill="#5b9466" opacity="1.0" transform="rotate(14.0 216.9 128.1)"/>
+  <ellipse cx="246.8" cy="144.0" rx="44" ry="26" fill="#22543d" opacity="1.0" transform="rotate(42.0 246.8 144.0)"/>
+  <ellipse cx="265.8" cy="172.1" rx="44" ry="26" fill="#5b9466" opacity="1.0" transform="rotate(70.0 265.8 172.1)"/>
+  <circle cx="200" cy="118" r="15" fill="#fdfaf3"/>
+  <circle cx="182" cy="106" r="12" fill="#fdfaf3"/>
+  <circle cx="218" cy="106" r="12" fill="#fdfaf3"/>
+  <circle cx="184" cy="132" r="12" fill="#fdfaf3"/>
+  <circle cx="216" cy="132" r="12" fill="#fdfaf3"/>
+  <circle cx="200" cy="120" r="7" fill="#f2c14e"/>
+</svg>

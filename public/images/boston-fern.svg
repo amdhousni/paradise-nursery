@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Boston Fern">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f9f1"/>
+      <stop offset="100%" stop-color="#e2efe0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  
+  <path d="M142 196 L258 196 L244 252 Q240 264 230 264 L170 264 Q160 264 156 252 Z" fill="#c2743c"/>
+  <rect x="136" y="182" width="128" height="22" rx="6" fill="#a75f30"/>
+  <path d="M142 196 L180 196 L168 264 L170 264 Q160 264 156 252 Z" fill="#ffffff" opacity="0.08"/>
+  <ellipse cx="180.1" cy="172.2" rx="17" ry="7" fill="#2e6b46" opacity="1.0" transform="rotate(-63 180.1 172.2)"/>
+  <ellipse cx="162.0" cy="153.8" rx="16" ry="7" fill="#7dbb84" opacity="1.0" transform="rotate(-13 162.0 153.8)"/>
+  <ellipse cx="162.9" cy="150.1" rx="15" ry="7" fill="#2e6b46" opacity="1.0" transform="rotate(-63 162.9 150.1)"/>
+  <ellipse cx="144.8" cy="131.7" rx="14" ry="7" fill="#7dbb84" opacity="1.0" transform="rotate(-13 144.8 131.7)"/>
+  <ellipse cx="145.6" cy="128.0" rx="13" ry="7" fill="#2e6b46" opacity="1.0" transform="rotate(-63 145.6 128.0)"/>
+  <ellipse cx="127.5" cy="109.6" rx="12" ry="7" fill="#7dbb84" opacity="1.0" transform="rotate(-13 127.5 109.6)"/>
+  <ellipse cx="128.4" cy="106.0" rx="11" ry="7" fill="#2e6b46" opacity="1.0" transform="rotate(-63 128.4 106.0)"/>
+  <ellipse cx="110.3" cy="87.6" rx="10" ry="7" fill="#7dbb84" opacity="1.0" transform="rotate(-13 110.3 87.6)"/>
+  <ellipse cx="111.1" cy="83.9" rx="9" ry="7" fill="#2e6b46" opacity="1.0" transform="rotate(-63 111.1 83.9)"/>
+  <ellipse cx="206.0" cy="160.0" rx="17" ry="7" fill="#2e6b46" opacity="1.0" transform="rotate(-25 206.0 160.0)"/>
+  <ellipse cx="194.0" cy="146.0" rx="16" ry="7" fill="#7dbb84" opacity="1.0" transform="rotate(25 194.0 146.0)"/>
+  <ellipse cx="206.0" cy="132.0" rx="15" ry="7" fill="#2e6b46" opacity="1.0" transform="rotate(-25 206.0 132.0)"/>
+  <ellipse cx="194.0" cy="118.0" rx="14" ry="7" fill="#7dbb84" opacity="1.0" transform="rotate(25 194.0 118.0)"/>
+  <ellipse cx="206.0" cy="104.0" rx="13" ry="7" fill="#2e6b46" opacity="1.0" transform="rotate(-25 206.0 104.0)"/>
+  <ellipse cx="194.0" cy="90.0" rx="12" ry="7" fill="#7dbb84" opacity="1.0" transform="rotate(25 194.0 90.0)"/>
+  <ellipse cx="206.0" cy="76.0" rx="11" ry="7" fill="#2e6b46" opacity="1.0" transform="rotate(-25 206.0 76.0)"/>
+  <ellipse cx="194.0" cy="62.0" rx="10" ry="7" fill="#7dbb84" opacity="1.0" transform="rotate(25 194.0 62.0)"/>
+  <ellipse cx="206.0" cy="48.0" rx="9" ry="7" fill="#2e6b46" opacity="1.0" transform="rotate(-25 206.0 48.0)"/>
+  <ellipse cx="229.4" cy="164.8" rx="17" ry="7" fill="#2e6b46" opacity="1.0" transform="rotate(13 229.4 164.8)"/>
+  <ellipse cx="228.5" cy="161.1" rx="16" ry="7" fill="#7dbb84" opacity="1.0" transform="rotate(63 228.5 161.1)"/>
+  <ellipse cx="246.6" cy="142.7" rx="15" ry="7" fill="#2e6b46" opacity="1.0" transform="rotate(13 246.6 142.7)"/>
+  <ellipse cx="245.8" cy="139.1" rx="14" ry="7" fill="#7dbb84" opacity="1.0" transform="rotate(63 245.8 139.1)"/>
+  <ellipse cx="263.8" cy="120.7" rx="13" ry="7" fill="#2e6b46" opacity="1.0" transform="rotate(13 263.8 120.7)"/>
+  <ellipse cx="263.0" cy="117.0" rx="12" ry="7" fill="#7dbb84" opacity="1.0" transform="rotate(63 263.0 117.0)"/>
+  <ellipse cx="281.1" cy="98.6" rx="11" ry="7" fill="#2e6b46" opacity="1.0" transform="rotate(13 281.1 98.6)"/>
+  <ellipse cx="280.2" cy="94.9" rx="10" ry="7" fill="#7dbb84" opacity="1.0" transform="rotate(63 280.2 94.9)"/>
+  <ellipse cx="298.3" cy="76.5" rx="9" ry="7" fill="#2e6b46" opacity="1.0" transform="rotate(13 298.3 76.5)"/>
+</svg>
